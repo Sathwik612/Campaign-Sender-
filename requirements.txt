@@ -1,0 +1,5 @@
+# python-dotenv: loads your secrets from the .env file so credentials never
+# live in source code. This is the ONLY third-party dependency; everything
+# else (smtplib, email, csv, argparse, logging, ssl) is the Python standard
+# library.
+python-dotenv>=1.0.0

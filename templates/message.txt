@@ -1,0 +1,11 @@
+Hi {{first_name}},
+
+This is a sample plain-text version of your message. Delete it and paste your
+own plain-text draft here. If you leave this file empty or delete it, a basic
+plain-text version is generated automatically from your HTML, but a hand-written
+version reads better.
+
+Your school: {{school}}
+
+Best regards,
+Your Name

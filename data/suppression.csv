@@ -1,0 +1,3 @@
+email
+# Put one email address per line below (the header line above is ignored).
+# Anyone listed here is skipped and logged as SKIPPED, never sent to.
